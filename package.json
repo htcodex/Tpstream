@@ -1,0 +1,17 @@
+{
+  "name": "tpstream-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TPStream - an SEO topic-cluster (pillar/cluster) website for an IPTV brand. Zero-dependency static build.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "serve": "node scripts/serve.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "placeholders": "node scripts/make-placeholders.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

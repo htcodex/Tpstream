@@ -1,0 +1,12 @@
+slot,role,page,width,height,file,alt
+pillar-iptv-subscription,hero,/iptv-subscription/,1200,800,/assets/img/pillar-iptv-subscription.svg,"Living room television showing an IPTV subscription dashboard with channel categories and a programme guide"
+subscription-plan-cards,rail,/iptv-subscription/,900,600,/assets/img/subscription-plan-cards.svg,"Comparison of three IPTV subscription tiers showing monthly price, connection count and included features"
+subscription-living-room,rail,/iptv-subscription/,900,600,/assets/img/subscription-living-room.svg,"Television in a living room playing a live sports channel through an IPTV subscription"
+subscription-plans-pricing,rail,/iptv-subscription/plans-and-pricing/,900,600,/assets/img/subscription-plans-pricing.svg,"Table comparing IPTV subscription tiers with monthly prices and simultaneous connection counts"
+subscription-free-trial,rail,/iptv-subscription/free-trial/,900,600,/assets/img/subscription-free-trial.svg,"Streaming app on a tablet showing a trial playlist with channel load times and bitrate details"
+subscription-monthly-yearly,rail,/iptv-subscription/monthly-vs-yearly/,900,600,/assets/img/subscription-monthly-yearly.svg,"Chart comparing the cumulative cost of monthly, quarterly and annual IPTV subscription billing over twelve months"
+subscription-multi-device,rail,/iptv-subscription/multi-device/,900,600,/assets/img/subscription-multi-device.svg,"Family room setup with a television, tablet and phone each streaming a different IPTV channel"
+subscription-4k-premium,rail,/iptv-subscription/4k-premium/,900,600,/assets/img/subscription-4k-premium.svg,"Television displaying a 4K sports broadcast with an on-screen player statistics panel showing resolution and bitrate"
+subscription-billing-refunds,rail,/iptv-subscription/billing-and-refunds/,900,600,/assets/img/subscription-billing-refunds.svg,"Laptop showing an IPTV subscription invoice with the renewal date highlighted beside a bank card"
+home-hero-iptv-setup,hero,/,1200,800,/assets/img/home-hero-iptv-setup.svg,"Modern living room with a large television showing an IPTV channel guide and a streaming device on the shelf"
+blog-index-hero,hero,/blog/,1200,800,/assets/img/blog-index-hero.svg,"Desk with a laptop, notebook and remote control showing an IPTV article being drafted"

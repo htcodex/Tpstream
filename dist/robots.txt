@@ -1,0 +1,6 @@
+# TPStream
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://www.tpstream.tv/sitemap.xml
